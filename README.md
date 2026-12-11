@@ -15,3 +15,6 @@ Bilgisayarınızda Python kurulu olmalıdır.
 2. Terminal/Komut İstemi üzerinden şu komutu çalıştırın:
    ```bash
    python main.py
+
+## Geliştirme Sürecinde Yapay Zeka Kullanımı
+Bu projenin geliştirme sürecinde **Gemini** yapay zeka asistanından destek alınmıştır. Oyun mekaniklerinin kurgulanması, ipucu ve rekor/dosya kayıt fonksiyonlarının yazılması, karşılaşılan hataların ayıklanması ve kullanıcı geri bildirimlerine göre zorluk/ipucu dengelerinin iyileştirilmesi aşamalarında yapay zeka ile birlikte çalışılmış; üretilen kodlar çalıştırılarak test edilmiş ve doğrulanmıştır.
